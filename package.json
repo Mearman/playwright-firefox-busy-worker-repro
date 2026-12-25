@@ -1,0 +1,6 @@
+{
+  "name": "playwright-firefox-busy-worker-repro",
+  "private": true,
+  "scripts": { "repro": "node repro.mjs" },
+  "dependencies": { "playwright": "1.66.1" }
+}
